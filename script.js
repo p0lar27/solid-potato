@@ -3,5 +3,5 @@ const greeting = document.getElementById("greeting");
 
 button.addEventListener("click", function () {
   greeting.textContent = "Hello, thanks for visiting!";
-  greeting.style.color = "aqua";
+  greeting.style.color = "red";
 });
